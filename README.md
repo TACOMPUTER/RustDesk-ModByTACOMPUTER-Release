@@ -11,21 +11,21 @@ Thay `v2026.12.10` bằng phiên bản mod muốn tải (xem mục [Releases](..
 **Windows (PowerShell) .exe (chạy ngay)**
 ```powershell
 $v = "v2026.12.10"
-iwr "https://github.com/TACOMPUTER/RustDesk-TACOMPUTER-Release/releases/download/$v/rustdesk-1.5.5-x86_64_Mod-ClaudeAI-$v.exe" -OutFile "$env:USERPROFILE\Downloads\rustdesk-mod.exe"
+iwr "https://github.com/TACOMPUTER/RustDesk-ModByTACOMPUTER-Release/releases/download/$v/rustdesk-1.5.5-x86_64_Mod-ClaudeAI-$v.exe" -OutFile "$env:USERPROFILE\Downloads\rustdesk-mod.exe"
 Start-Process "$env:USERPROFILE\Downloads\rustdesk-mod.exe"
 ```
 
 **Windows (PowerShell) .msi (cài đặt)**
 ```powershell
 $v = "v2026.12.10"
-iwr "https://github.com/TACOMPUTER/RustDesk-TACOMPUTER-Release/releases/download/$v/rustdesk-1.5.5-x86_64_Mod-ClaudeAI-$v.msi" -OutFile "$env:USERPROFILE\Downloads\rustdesk-mod.msi"
+iwr "https://github.com/TACOMPUTER/RustDesk-ModByTACOMPUTER-Release/releases/download/$v/rustdesk-1.5.5-x86_64_Mod-ClaudeAI-$v.msi" -OutFile "$env:USERPROFILE\Downloads\rustdesk-mod.msi"
 Start-Process msiexec -ArgumentList "/i `"$env:USERPROFILE\Downloads\rustdesk-mod.msi`""
 ```
 
 **Linux (Mint / Ubuntu / Debian)**
 ```bash
 v=v2026.12.10
-wget "https://github.com/TACOMPUTER/RustDesk-TACOMPUTER-Release/releases/download/$v/rustdesk-1.5.5-x86_64_Mod-ClaudeAI-$v.deb" -O rustdesk-mod.deb
+wget "https://github.com/TACOMPUTER/RustDesk-ModByTACOMPUTER-Release/releases/download/$v/rustdesk-1.5.5-x86_64_Mod-ClaudeAI-$v.deb" -O rustdesk-mod.deb
 sudo apt install ./rustdesk-mod.deb
 ```
 
